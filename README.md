@@ -8,7 +8,7 @@ Local-first two-host podcast generation with:
 
 ## Demo
 
-[![Watch the 30-second demo](Thumbnail.png)](https://youtu.be/TEa6bUaMQIc)
+[![Watch the 30-second demo](Thumbnail.png)](https://youtu.be/DbCek5RxZm8)
 
 30-second sample generated with Ollama, XTTS v2, and InfiniteTalk.
 
