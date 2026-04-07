@@ -1,10 +1,16 @@
-# AI Podcast Script Maker
+# TalkForge
 
 Local-first two-host podcast generation with:
 
 - Ollama for script generation
 - XTTS v2 for dual-speaker English audio
 - InfiniteTalk for talking-head video rendering
+
+## Demo
+
+[![Watch the 30-second demo](Thumbnail.png)](https://youtu.be/TEa6bUaMQIc)
+
+30-second sample generated with Ollama, XTTS v2, and InfiniteTalk.
 
 The current project is organized around isolated runtimes so script generation, TTS, and video rendering do not fight over one mixed Python environment.
 
