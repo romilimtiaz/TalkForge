@@ -1,0 +1,18 @@
+{
+  "ollama_host": "http://127.0.0.1:11434",
+  "model": "llama3",
+  "timeout_seconds": 240,
+  "target_wpm": 135,
+  "min_wpm": 125,
+  "max_wpm": 145,
+  "podcast_realism_mode": true,
+  "max_validation_attempts": 2,
+  "quality_target_score": 7.5,
+  "max_turn_words": 42,
+  "max_turn_sentences": 3,
+  "ollama_options": {
+    "temperature": 0.95,
+    "top_p": 0.94,
+    "num_predict": 4096
+  }
+}

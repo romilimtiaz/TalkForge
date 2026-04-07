@@ -1,0 +1,3 @@
+# Core podcast generation stays stdlib-only.
+# `paramiko` is used by `run_remote_video.py` for SSH upload/run/download cleanup.
+paramiko>=3.4,<4
