@@ -1,0 +1,64 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.pytest_cache/
+.mypy_cache/
+
+# Local environments
+.venv/
+.venv-*/
+.venv-wsl310/
+venv/
+env/
+
+# Local settings and secrets
+settings.json
+.env
+.env.*
+
+# Runtime caches and temp files
+.runtime_cache/
+.cache/
+tmp/
+temp/
+*.tmp
+*.temp
+
+# Logs
+*.log
+
+# Large local artifacts
+LockedIn Setup 1.6.6.exe
+
+# Generated outputs
+outputs/
+save_audio/
+
+# Keep curated demo artifacts only
+!results/
+!results/README.md
+!results/.gitkeep
+!results/*.mp4
+
+# InfiniteTalk local runtime artifacts
+InfiniteTalk-main/tmp/
+InfiniteTalk-main/save_audio/
+InfiniteTalk-main/**/*.log
+InfiniteTalk-main/**/__pycache__/
+
+# Model weights and downloaded checkpoints
+InfiniteTalk-main/weights/
+*.pth
+*.pt
+*.safetensors
+
+# Hugging Face / XTTS downloads
+.huggingface/
+
+# OS/editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
